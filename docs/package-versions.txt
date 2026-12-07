@@ -1,0 +1,8 @@
+httpd-2.4.62-13.el9_8.9.x86_64
+mariadb-server-10.5.29-5.el9.x86_64
+php-8.2.36-1.module+el9.9.0+25365+396707ba.x86_64
+php-fpm-8.2.36-1.module+el9.9.0+25365+396707ba.x86_64
+php-mysqlnd-8.2.36-1.module+el9.9.0+25365+396707ba.x86_64
+php-mbstring-8.2.36-1.module+el9.9.0+25365+396707ba.x86_64
+php-gd-8.2.36-1.module+el9.9.0+25365+396707ba.x86_64
+php-xml-8.2.36-1.module+el9.9.0+25365+396707ba.x86_64
