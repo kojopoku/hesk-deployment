@@ -1,0 +1,11 @@
+# Never commit credentials or the live HESK config
+hesk_settings.inc.php
+*.sql
+*.sql.gz
+
+# HESK download archive
+hesk*.zip
+
+# Editor / OS junk
+*.swp
+.DS_Store

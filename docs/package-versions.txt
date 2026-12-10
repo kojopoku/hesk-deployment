@@ -6,3 +6,4 @@ php-mysqlnd-8.2.36-1.module+el9.9.0+25365+396707ba.x86_64
 php-mbstring-8.2.36-1.module+el9.9.0+25365+396707ba.x86_64
 php-gd-8.2.36-1.module+el9.9.0+25365+396707ba.x86_64
 php-xml-8.2.36-1.module+el9.9.0+25365+396707ba.x86_64
+$hesk_settings['hesk_version']='3.7.12';
